@@ -1,0 +1,69 @@
+/* ######### Matt Black Strip Main Menu Bar CSS ######### */
+
+.mattblackmenu ul
+{
+    margin: 0;
+    padding: 0;
+    font: bold 12px Verdana;
+    list-style-type: none;
+   border-bottom: 1px solid gray;
+    overflow: hidden;
+    width: 100%;
+}
+
+.mattblackmenu li
+{
+    display: inline;
+    margin: 0;
+}
+
+.mattblackmenu li a
+{
+    float: left;
+    display: block;
+    text-decoration: none;
+    margin: 0;
+    padding: 6px 8px; /*padding inside each tab*/
+    border-right: 1px solid white; /*right divider between tabs*/
+    color: #fff;
+    background: #006699;
+    width: 173px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+     /* border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;*/
+    text-align: center;
+}
+.long li a
+{
+    float: left;
+    display: block;
+    text-decoration: none;
+    margin: 0;
+    padding: 6px 8px; /*padding inside each tab*/
+    border-right: 1px solid white; /*right divider between tabs*/
+    color: #fff;
+    background: #006699;
+    width: 115px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+     /* border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;*/
+    text-align: center;
+}
+.mattblackmenu li a:visited
+{
+    color: white;
+}
+
+.mattblackmenu li a:hover
+{
+    background: #FF9900;
+    color: #FFFFFF;
+}
+
+.mattblackmenu a.selected
+{
+    background: #4E4F33;
+    color: #FFFFFF;/*background of tab with "selected" class assigned to its LI */
+}

@@ -1,0 +1,45 @@
+body {
+    background: #F9F9F9 none repeat scroll 0% 0%;
+    color: #0E171C;
+    font: 300 100%/1.5em "Lato",sans-serif;
+    margin: 0px;
+}
+
+.title{
+    text-align: center;
+}
+
+.subtitle{
+    color: rgb(80, 80, 80);
+    font-size: 1.2rem;
+    margin-top: 0.45rem;
+}
+
+.calendar-container {
+    position: relative;
+    margin: 0;
+    max-width: 100%;
+}
+
+.code-div{
+    margin: 16px auto;
+    max-width: 700px;
+}
+
+.calendar header {
+    background: #1088e7 !important;
+    color: #ffffff !important;
+    height: 42px;
+}
+.calendar thead td {
+    padding: 13px 0 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.calendar {
+    /* min-height: 295px; */
+    min-height: 263px;
+}
+/*.calendar table{
+    border: 1px solid #dedfe1;
+}*/
